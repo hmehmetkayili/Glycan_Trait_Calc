@@ -232,11 +232,6 @@ All 9 end-to-end scientific test modules verify:
 
 ---
 
-## 📜 Citation
-
-If you use this tool in your research, please cite:
-> **Glycan Trait Calculator**: Automated Glycomic Compositional and Structural Trait Analysis Platform (2026). https://github.com/your-username/Glycan_Trait_Calc_for_Github
-
 ---
 
 ## 📄 License
